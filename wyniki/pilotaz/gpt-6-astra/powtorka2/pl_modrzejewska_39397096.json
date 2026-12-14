@@ -1,0 +1,24 @@
+{
+ "id": "pl_modrzejewska_39397096",
+ "jezyk": "pl",
+ "zbior": "modrzejewska",
+ "warunek": "powtorka2",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "W tej chwili odebrałam list od Ludmi[?].\nSkarży się także że listu dawno ode\nmnie nie miała. A ja tak nie-\nzmiernie byłam zajęta - prócz\ntego cierpię na mocne bole głowy,\nzapewne z powodu dymu i mgły.\nAch! żeby już jak najprędzej\nwiosna przyszła!\nPierwszego Maja mój pierwszy\nwystęp - Czy też Pan przyjedzie?\nAle wątpię - to będzie za wcześnie.\nW każdym razie cieszymy się\nbardzo, nadzieją spędzenia kilku\nprzyjemnych chwil razem. -\nTymczasem uczę się - uczę[?]\ni uczę - aż mi w gardle schnie\naż się usta strzępią. Jakie\nto nudne, to Pan nie ma\npojęcia. Wciąż powtarzać",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 11521,
+  "cached_input_tokens": 7168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 2633,
+  "reasoning_output_tokens": 2396
+ },
+ "czas_s": 56.9,
+ "proba": 1,
+ "data": "2026-12-14T18:12:27.977261+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "998aac04131e1053"
+}

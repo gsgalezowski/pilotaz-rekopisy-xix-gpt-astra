@@ -1,0 +1,24 @@
+{
+ "id": "pl_tarnowski_ws1",
+ "jezyk": "pl",
+ "zbior": "tarnowski",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "Widzenie\n(do muzyki.)\n\nSpłakany nocą – usnąłem rano\nUjrzałem twarz jéj bladą stroskaną,\nZmieniona w stroju żałobnym stała\nW mirtowym gaju, z lirą płakała....\nSchyliłem się i łzy jéj zcałowałem\nCo lśniły jak na licu lilij białem,\nLecz z moich oczu nowe[?] łzy spłynęły\nI na obliczu jéj nie[?] zawisnęły....\nTak znów jéj lice we łzach ujrzałem\nI mówiąc niepłacz!... z serca się śmiałem !..\nTu się zbudziłem...\n                         mara[?] zniknęła !..\nZniknęła . . . . . . . . .\n                                      1869. Weimar.\n\nTarnowski Wład[?] 1869\n72!",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 11387,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 3828,
+  "reasoning_output_tokens": 3570
+ },
+ "czas_s": 81.9,
+ "proba": 1,
+ "data": "2026-12-14T13:00:04.818839+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "e9b0613c765d6de1"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pl_libelt_39392052",
+ "jezyk": "pl",
+ "zbior": "libelt",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "Analiza Spektralna\n\nPrzedmiot, który nas w dzisiejszej prelekcyi zajmo-\nwać będzie, stanowi osobną gałąź umiejętności fizycznej,\nna rozłożystem drzewie nauk przyrodniczych nie\ndawno dopiero, bo zaledwie od 10 lat odrosłą, i dla\ntego nie jednemu z szanownych słuchaczów za-\nledwie z nazwiska znaną. Wyjmuję naturalnie\nmężów uczonych, którym z powołania, wszystkie\nnowe wielkie odkrycia na polu umiejętności nie\nmogą być obce. A jednak jest to nauka tak wiel-\nkiej wagi, i tak nieobliczonych na przyszłość rezul-\ntatów, że warto, aby i publiczność innym zawodom\noddana, a ścisłym umiejętnym badaniom nie poświę-\ncająca się, nabrała o niej wyobrażenia i podziwiła[?]\nku własnemu oświeceniu i podnieceniu ducha,\njaka jest potęga i doniosłość badawczego rozumu\nludzkiego.\nAnaliza spektralna, której nazwisko później dopie-\nro stanie nam się jasnem, będąca połączeniem optyki-\nczyli nauki o świetle, z astronomią fizyczną, czyli\nnauki o fizycznej naturze słońca, planet, gwiazd\ni mgławic niebieskich, sięgła wzrokiem geniuszu\nw tak odległe regiony, do jakich się nawet myśl\nludzka zapuszczać nie śmiała. O czem przed 10\nlaty nikt marzyć nawet nie odważył się, stało\nsię\n\nJak w rodzinie wydarzenie\nważne całą rodzinę\nobchodzi, jak ważny\nwielki wypadek życia[?]\nwspólną[?] dumę narodową\npodnosi[?], tak i ludzkość\ncała czuje się w solidar-\nności ducha, i nikomu\nobojętnem być nie może\njakie zdumie-\nwające zdobycze duch\nten w dziedzinie nauki\npoczynił. Wspólny to\nkażdego z nas interes\ni nie wątpię, że jeżeli\nnie mój wykład to rzecz[?]\nsama poruszy ciekawość\nSz[?] moich[?] słuchaczów",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12119,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5976,
+  "reasoning_output_tokens": 5369
+ },
+ "czas_s": 153.5,
+ "proba": 1,
+ "data": "2026-12-14T13:12:37.908683+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "d80d6a04ad494602"
+}

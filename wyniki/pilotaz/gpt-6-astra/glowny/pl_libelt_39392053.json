@@ -1,0 +1,24 @@
+{
+ "id": "pl_libelt_39392053",
+ "jezyk": "pl",
+ "zbior": "libelt",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "się rozległem teatrem [nieczytelne] dociekań.\nTajemnice, o których wtedy jeszcze sądzono, że ich\nrozum ludzki nigdy nie odkryje, zostały odsłonione\ni z całą mocą przekonania, wyrokujemy[?] dziś o fizycz-\nnym składzie ciał niebieskich zawieszonych w\nniezmierzonych przepaściach nie-\nbieskich.\nPoczątek tej nauki ukrywał się w codziennych doś-\nwiadczeniach, na które już człowiek patrzał, odkąd\nzamieszkał na ziemi. Widział tęczę różnobarwną na\nniebie, widział tę samą wstęgę kolorów w kroplach\nrosy, promieniem Słońca oświeconej, widział jak przez naczy-\nnia[?] wodą napełnione[?] i przez wyszlifowane[?] kryształy[?]\nw oknie, pasmo cudnych farb tęczowych malowało\nsię na podłodze, gdy światło słoneczne przez te\nszkła padało.\nTa okoliczność, że [nieczytelne] przez środek szkła\nzjawisko kolorowego światła się pojawiło, napro-\nwadziła na urobienie ze szkła tak nazwanego,\npryzmatu, czyli trójściennego graniastosłupu, w którym\ndwie ściany dobrze wyszlifowane są do siebie pochylone, a trzecia najszersza[?]\nstanowi grzbiet narzędzia szklannego. Trójścian taki\nszklany[?] i [nieczytelne] ma rozmaitą grubość, powiększającą\nsię od ostrza ku grzbietowi. Aby za pomocą tego na-\nrzędzia módz obserwować tylko jedną małą wiązkę\npromieni światła, trzeba zaciemnić izbę okiennicą, w któ-\nrej zrobić otwór, wielkości np. złotówki, przez któryby\nto światło\n\nwidział ją we łzie[?] oka\n[nieczytelne] Słonecznego,\nw kroplistych bryzgach\nfontan i wodospadów\n\ni w linii ostrej się\nłączą",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12647,
+  "cached_input_tokens": 7168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 7095,
+  "reasoning_output_tokens": 6519
+ },
+ "czas_s": 147.6,
+ "proba": 1,
+ "data": "2026-12-14T18:16:41.806602+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "1135435c2500b48f"
+}

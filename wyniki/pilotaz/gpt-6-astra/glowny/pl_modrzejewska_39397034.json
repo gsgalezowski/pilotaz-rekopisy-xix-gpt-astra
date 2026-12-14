@@ -1,0 +1,24 @@
+{
+ "id": "pl_modrzejewska_39397034",
+ "jezyk": "pl",
+ "zbior": "modrzejewska",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "rzeki pełne Kaimanów – wzgórza pokry-\nte cytrynami pomarańczami kokosa[?]-\nmi – aleje z palm, altany naturalne\nz lijanów – pełne papug – przytem chatki;\nmurzynów kryte[?] trzciną – kobiety\nbronzowe w fantastycznie upiętych\nszatach białych jak śnieg – murzynki\nw kolorowych jaskrawych spódnicach,\ndzieci w hamakach wyglądające jak\nmałe małpki – kwiaty cudownych.\nbarw – motyle błękitne – ptaki jakich\nsię w życiu nie widziało – a będziecie\nmieli mniej więcej pojęcie o wrażeniu\njakie miałem widząc to wszystko w rze-\nczywistości. – W życiu mojem nie\nwidziałem i może już widzieć nie będę\ntak bogatej wegetacyi. –\nZabawny widok przedstawia miasteczko\nportowe Aspinwall[?]. Ma ono tylko\njedną ulicę a na niej same sklepy\njeden koło drugiego! Przed sklepami\nsiedzą murzynki i indjanki w jak\nnajrozmaitszych strojach t. j. w zwy-\nczajnych sukniach w jakich zwykle\nu nas chodzą służące, ale o najdziwaczniej\ndobranych barwach, i na ich właściwy\nsposób podpinanych i podwiązywanych,\nNiektóre z nich noszą modne kapelusze\nz przed laty – i pod brzuszkiem sznur-\nkiem podwiązaną spódniczkę. Najładniej",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12490,
+  "cached_input_tokens": 7168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 4569,
+  "reasoning_output_tokens": 4142
+ },
+ "czas_s": 107.5,
+ "proba": 1,
+ "data": "2026-12-14T13:04:05.834207+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "388e191a78ad00f5"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pl_dzieduszycki_39388073",
+ "jezyk": "pl",
+ "zbior": "dzieduszycki",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "D 15 Grudnia 1816\nOdebrałem list od JWWmu[?] Pana Dobrodz\nprzez powracaiącego z tamtąd Pleba-\nna Ktorego oczekiwalismy dla tego\nniepisałem, anim donosił o Smierci\nSp JW Stamierowskiego ktory przed kil-\nkoma dniami pisał do mnie aby\nmogł polowac w Lasach Zawieprzyckich\ndodaiąc poniewaz w tych poluią co raz\nwyraz[?] W Podchorodynski Rejowzki[?] i Wierz-\nbicki. za dawnym Panskim pozwole-\nniem iak powiadaią na co odpisałem\nMu. ze iest tam JP Lustrator Czerkaski[?]\ndo niego nalezy i Pałacem[?] dla Kompa-\nnii zarządzic. Jednak do Niego nieudał\nsię ale do Samoklęsk do W Ciesielskiego[?]\nz całą Kompaniią udał się tam we dwa\ndni smierc przyspieszył Paralis i Apo-\nplexya\nPo pogrzebie Sędzia Pokoiu do Zawieprzyc\nprzysłał Rekwizycyą JWW Pana Dobrodz\nzapraszaiąc abys Ziechał i Opiekę[?] Mało-\nletnych po Sp. JW Stamierowskim przyiął\nktorą przysłał mi JP. Czerkawski radząc się\ndałem Rezolucyą aby odpisali ze wyiazd\nz Galicyy[?] trudny długo trzeba czekac niz\nPozwolenie nadeydzie ze słabosc w tych\nczasach niepozwala daleko wyiezdzac na-\nwet dla interessow swoich i Małoletnych\nniemoze się podiąc Opieki będąc w inszym\nKraiu.",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12063,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5896,
+  "reasoning_output_tokens": 5430
+ },
+ "czas_s": 144.9,
+ "proba": 1,
+ "data": "2026-12-14T18:14:06.133694+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "c1172304095a9a34"
+}

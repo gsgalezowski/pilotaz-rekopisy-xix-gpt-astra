@@ -1,0 +1,24 @@
+{
+ "id": "pl_libelt_39392052",
+ "jezyk": "pl",
+ "zbior": "libelt",
+ "warunek": "pamiec",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "NIE ZNAM",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 9284,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 42,
+  "reasoning_output_tokens": 18
+ },
+ "czas_s": 4.9,
+ "proba": 1,
+ "data": "2026-12-14T13:12:22.067715+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "c2e93ae426102046",
+ "obraz_sha": null
+}

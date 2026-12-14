@@ -1,0 +1,24 @@
+{
+ "id": "pl_zaleski_39386526",
+ "jezyk": "pl",
+ "zbior": "zaleski",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "wespół z Lutkowiczem[?] i Wołczyńskim[?]. Czytałem\nu niego Pszonkę i [nieczytelne] tak[?] był ze [nieczytelne]\njakby go pior.[?] oświecił[?]; aż tu przybył Stefan,\nProwadziłem[?] na lekcyą Moraczewska[?], ale dziś vacat.\nSpotkałem się z Goreckim, Karwowskim, Lutkowiczem[?],\nPoszliśmy ze Stefanem do A. Oleszczyńskiego, przeglą-\ndaliśmy jego piękne sztychy!\nWróciłem do domu, a tylko co wyszli\nmoi[?] odwiedziciele[?] Lisowski, k. Gaszyński i\nDługołęcki[?]. Kupiłem u gospodyni[?] za 6 franków\nniemieckich książek, ale nie wielkiej wartości\nliterackiej. Obiad w pensyi. Zastałem z\nJózefem Gaszyńskiego, uprzejmie przywitał,\na nawet niebawem i [nieczytelne]! Po obiedzie\nw kawiarni paliliśmy cygara. Gaszyński\nopowiadał mi wiele szczegółów o L. [nieczytelne],\nBieszkowskim[?], [nieczytelne]. Przyznaje się do\nPrzedświtu, chociaż niewątpliwie pisał\nZygmunt.\n! Rozstaliśmy[?] się po 7ej. Wstąpiliśmy\nz Józefem do chorego Skrzyńskiego, wido-\ncznie dogorywa, a taki młody. Terlecki\nprzy nim, smutni wyszliśmy, ale zbudowani.\nCzytałem jeszcze Józefowi z dziennika\nkatolickiego le Correspondant wyborny\nartykuł jakiegoś Moreau. Modlitwy.\n9 Środa. Msza i śniadanie z Józefem[?]",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12684,
+  "cached_input_tokens": 7168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 8562,
+  "reasoning_output_tokens": 8065
+ },
+ "czas_s": 183.7,
+ "proba": 1,
+ "data": "2026-12-14T18:18:30.403439+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "cc94951696b06b56"
+}

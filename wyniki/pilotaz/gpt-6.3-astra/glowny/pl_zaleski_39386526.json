@@ -1,0 +1,24 @@
+{
+ "id": "pl_zaleski_39386526",
+ "jezyk": "pl",
+ "zbior": "zaleski",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "wespół z Lutkowiczem[?] i Wilczyńskim. Czytałem\nu niego Pszonkę i wyborny tam figl ze narodowości\njakby go pisał Witwicki; aż tu przyszedł Stefan,\nRuszyłem na lekcyą Mickiewicza, ale dziś vacat.\nSpotkałem się z Góreckim, Karwowskim, Lutkowiczem[?],\nPoszliśmy ze Stefanem do A. Oleszczyńskiego, przeglą-\ndaliśmy jego piękne sztychy.\nWróciłem do domu, a tylko co wyszli\nmię[?] odwiedzenie[?] Linowski, K. Gaszyński i\nRogalski. Kupiłem u gospodyni za 6 fr. mnóstwo\nniemieckich książek, ale niewielkiej wartości\nliterackiej. Obiad w pensyi. Zastałem z\nJózefem Gaszyńskiego, uprzejmie przywitał,\na nadszedł niebawem i Linowski. Po obiedzie\nw kawiarni paliliśmy cygara. Gaszyński\nopowiadał mi wiele szczegółów o Z. Krasińskim,\nCieszkowskim, Laprade[?]. Przyznaje się do\nPrzedświtu, chociaż niewątpliwie pisał\nZygmunt.\nRozeszliśmy się po 7ej. Wstępowaliśmy\nz Józefem do chorego Skrzyńskiego, wido-\ncznie dogorywa, a taki młody. Terlecki[?]\nprzy nim, smutni wyszliśmy, ale zbudowani.\nCzytałem jeszcze Józefowi z dziennika\nkatolickiego le Correspondant wyborny\nartykuł jakiegoś Moreau. Modlitwy.\n7 Środa. Msza i śniadanie, z Kajetanem[?]",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12154,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5881,
+  "reasoning_output_tokens": 5416
+ },
+ "czas_s": 131.6,
+ "proba": 1,
+ "data": "2026-12-14T18:16:17.757316+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "cc94951696b06b56"
+}

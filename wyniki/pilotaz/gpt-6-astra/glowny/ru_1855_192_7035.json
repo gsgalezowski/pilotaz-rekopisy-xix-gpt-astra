@@ -1,0 +1,24 @@
+{
+ "id": "ru_1855_192_7035",
+ "jezyk": "ru",
+ "zbior": "raport_1855_192",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "отъ имени[?] Ея[?] [nieczytelne] [nieczytelne] [nieczytelne]\nвъ силѣ[?] ст.[?] 135[?] [nieczytelne] [nieczytelne]\n[nieczytelne], [nieczytelne] въ[?] [nieczytelne]\nтаковыхъ[?], уплата[?] [nieczytelne] [nieczytelne] [nieczytelne]\nНа основаніи[?] [nieczytelne] [nieczytelne]\nКазенную[?] [nieczytelne] [nieczytelne]\nотъ[?] [nieczytelne] [nieczytelne] [nieczytelne] на\n[nieczytelne] [nieczytelne] Ея[?] [nieczytelne]\nна [nieczytelne] [nieczytelne]\nсебѣ[?] [nieczytelne] [nieczytelne] [nieczytelne]\n[nieczytelne] [nieczytelne].\nВъ [nieczytelne] [nieczytelne] въ[?]\nслучаѣ[?], именно[?] въ [nieczytelne]\nкакъ и въ[?] [nieczytelne] [nieczytelne]\n[nieczytelne] и [nieczytelne]\nонъ не [nieczytelne] [nieczytelne] [nieczytelne]\nкакъ Обѣ[?] [nieczytelne] [nieczytelne]\n([nieczytelne] [nieczytelne] [nieczytelne]) и\n[nieczytelne], [nieczytelne] [nieczytelne] [nieczytelne]\n\n9. Награда[?]",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 16517,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 3792,
+  "reasoning_output_tokens": 3346
+ },
+ "czas_s": 96.1,
+ "proba": 1,
+ "data": "2026-12-14T13:09:59.062262+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "0f7451f12fbdef8b",
+ "obraz_sha": "b477215bab728e97"
+}

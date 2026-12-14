@@ -1,0 +1,24 @@
+{
+ "id": "pl_tarnowski_ws1",
+ "jezyk": "pl",
+ "zbior": "tarnowski",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "(Do [nieczytelne])\nWidzenie\n(do muzyki.)\n\nSpotkałem muzę – usnąłem rano\nUjrzałem twarz jéj bladą stroskaną,\nZmieniona w Stroju żałobnym stała\nW mirtowym[?] gaju, z lirą płakała....\nSchyliłem się i łzy jéj zcałowałem\nCo lśniły[?] jak na licu lilji białem,\nLecz z moich óczu łzy spłynęły\nI na obliczu jéj mi zawisnęły....\nTak twarz jéj już[?] ze łzów[?] wyprałem\nI mówiąc wybacz... z [nieczytelne] się śmiałem!...\nTu się zbudziłem...\nmuza zniknęła!...\nZniknęła........\n1869. Weimar.\n\nTarnowski Wład[?] 1869",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 11919,
+  "cached_input_tokens": 7168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5955,
+  "reasoning_output_tokens": 5696
+ },
+ "czas_s": 136.1,
+ "proba": 1,
+ "data": "2026-12-14T13:00:19.549398+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "e9b0613c765d6de1"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pl_zmichowska_39393472",
+ "jezyk": "pl",
+ "zbior": "zmichowska",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "Dnia 24 Czerwca 1875\nJulja darowała mi tę książkę, żebym w niej od czasu do czasu\nrzuciła jakie wspomnienie o ludziach i zdarzeniach, a rzuciła\nz całą swobodą, lub raczej bezładem przesuwających się w danej\nchwili myśli i usposobień Dzisiaj pierwszy raz ochota mi do\ntego przyszła. Jest to druga rocznica śmierci Kazimiery\nZiemięckiej. Zbudziłam się o czwartej, choć bardzo zmęczona za-\nsnąć już nie mogłam, i uprzytomniły mi się różne chwile\nwspólnie przeżyte niegdyś, aż i to przyszło do głowy, że wła-\nśnie takie ulatujące obrazki najlepiej byłoby w słowo chwy[?]\nustalić i do papieru przykleić - Nie łatwa to rzecz jednak.\nOt, nim te kilka wierszy napisałam już mi pełno drobnych\nszczegółów uciekło, pełno jaśniejszych promyczków przy-\ngasło. —\nPierwszy raz poznałam Kazimierę w zimie 1842ᵍᵒ roku. By-\nłam podówczas w domu Państwa Kisielnickich, przy ich córce An-\ndzi, szesnastoletniej panience, dla dokończenia jej edukacyi. Trze-\nba przyznać, że owo dokończenie szło wcale nie pedagogicznie,\nale bardzo poczciwie; nie wiele może postąpiła w historyi, literatu-\nrze i francuzczyźnie okazało się w końcu, ale to pewna, że Andzia\npokochała i mnie i to wszystko, co ja kochałam, a dom jej rodziców",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 14707,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 4819,
+  "reasoning_output_tokens": 4376
+ },
+ "czas_s": 116.6,
+ "proba": 1,
+ "data": "2026-12-14T12:58:03.442956+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "843a49cc5857eff4"
+}

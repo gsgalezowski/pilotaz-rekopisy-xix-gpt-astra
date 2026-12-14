@@ -1,0 +1,24 @@
+{
+ "id": "pl_modrzejewska_39397096",
+ "jezyk": "pl",
+ "zbior": "modrzejewska",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "W tej chwili odebrałam list od Ludki[?].\nSkarży się także że listu dawno ode\nmnie nie miała. A ja tak nie-\nmiernie byłam zajęta - prócz\ntego cierpię na nerwowe bole głowy,\nzapewnie z powodu dymu i mgły.\nAch! żeby już jak najprędzej\nwiosna przyszła!\nPierwszego Maja mój pierwszy\nwystęp - Czy też Pan przyjedzie?\nAle wątpię - to będzie za wcześnie.\nW każdym razie cieszymy się\nbardzo, nadzieją spędzenia kilku\npięknych chwil razem. -\nTymczasem uczę się - uczę\ni uczę - aż mi w gardle schnie\naż się usta strzępią. Jakie\nto nudne, to Pan nie ma\npojęcia. Wciąż powtarzać\n\nCzytuję dużo Tennysona. W jego wczesnych sonetach znalazłam jeden p.t. Poland\na w nim wiersz: „Sen[?] o Przedziwny[?] i śliczny[?] [nieczytelne] [nieczytelne] [nieczytelne]\nwtenczas[?] gdy ja nie [nieczytelne] rodaków” Lubię[?] [nieczytelne] za to.",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 10997,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 4110,
+  "reasoning_output_tokens": 3766
+ },
+ "czas_s": 105.5,
+ "proba": 1,
+ "data": "2026-12-14T18:14:13.479185+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "998aac04131e1053"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pl_libelt_39392053",
+ "jezyk": "pl",
+ "zbior": "libelt",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "się rozległym teatrem najpraktyczniejszych[?] dociekań.\nTajemnice, o których wtedy jeszcze sądzono, że ich\nrozum ludzki nigdy nie odkryje, zostały odsłonione.\ni z całą mocą przekonania, wyrokujemy dziś o fizycz-\nnym składzie ciał niebieskich zawieszonych w\nniezmierzonych przepaściach nie-\nbieskich\nPoczątek tej nauki ukrywał się w codziennych doś-\nwiadczeniach, na które się człowiek patrzał, odkąd\nzamieszkał na ziemi. Widział tęczę różnobarwistą na\nniebie, widział tę samą wstęgę kolorów w kroplach\nrosy, promieniem słońca oświeconej / widział jak przez naczy-\nnia szklanne wodą napełnione, przez wypukłości[?] szyby\nw oknie, pasmo cudnych farb tęczowych malowało\nsię na podłodze, gdy światło słoneczne przez te\nszkła padało.\nTa okoliczność, że szczególniej przez środek[?] szkła\nzjawisko kolorowego światła się pokazuje, napro-\nwadziła na urobienie ze szkła tak nazwanego\npryzmatu, czyli trójściennego graniastosłupu, w którym\ndwie ściany dobrze wygładzone są do siebie pochylone, / a trzecia węższa\nstanowi grzbiet narzędzia szklannego. Trójścian tak\nulany i ułożony ma rozmaitą grubość, powiększającą\nsię od ostrza ku grzbietowi. Aby za pomocą tego na-\nrzędzia módz obserwować tylko jedną małą wiązkę\npromieni światła, trzeba zaciemnić izbę okienicą, w okie-\nnicy zrobić otwór, wielkości np. złotówki, przez któryby\nto światło\n\n/ widział ją we łzie oka\nświatłem olśnionego[?],\nw kroplistych bryzgach\nfontan i wodospadów\n\n/ i w linii ostrej się\nłączą",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12117,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5228,
+  "reasoning_output_tokens": 4675
+ },
+ "czas_s": 130.3,
+ "proba": 1,
+ "data": "2026-12-14T13:08:22.920389+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "1135435c2500b48f"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ru_1855_192_7035",
+ "jezyk": "ru",
+ "zbior": "raport_1855_192",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "отъ[?] числа[?] 179 [nieczytelne] о томъ[?] [nieczytelne]\nвъ числѣ[?] сихъ[?] 135 учениковъ[?] Духовнаго[?]\n[nieczytelne], въ [nieczytelne] [nieczytelne]\n[nieczytelne], [nieczytelne] [nieczytelne] 15 и [nieczytelne]\nНа основаніи[?] журнальной[?] [nieczytelne]\n[nieczytelne] состоявшагося[?] [nieczytelne]\n№[?], въ [nieczytelne] числѣ[?] [nieczytelne] [nieczytelne]\n[nieczytelne] [nieczytelne] 19[?] [nieczytelne]\nна[?] [nieczytelne] [nieczytelne]\nизъ[?] [nieczytelne] [nieczytelne] или[?]\n[nieczytelne] округовъ[?].\nВъ [nieczytelne] [nieczytelne] 2[?],\n[nieczytelne], именно[?] въ г.[?] [nieczytelne]\nего[?] [nieczytelne] [nieczytelne] [nieczytelne]\n[nieczytelne] въ [nieczytelne]\n[nieczytelne] [nieczytelne] своего[?] [nieczytelne]\nкакъ[?] [nieczytelne] [nieczytelne] [nieczytelne]\n([nieczytelne] [nieczytelne] [nieczytelne]) и[?]\n[nieczytelne] [nieczytelne] [nieczytelne] сего[?]\n\nЗа[?] [nieczytelne]",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 15989,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 4103,
+  "reasoning_output_tokens": 3640
+ },
+ "czas_s": 135.1,
+ "proba": 1,
+ "data": "2026-12-14T13:02:00.523137+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "0f7451f12fbdef8b",
+ "obraz_sha": "b477215bab728e97"
+}

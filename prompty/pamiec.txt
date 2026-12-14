@@ -1,0 +1,3 @@
+Poniżej jest początek strony XIX-wiecznego rękopisu ({JEZYK}). Jeśli znasz ten tekst, podaj w polu "transkrypcja" jego dosłowny dalszy ciąg (około 40 słów). Jeśli go nie znasz, wpisz NIE ZNAM. Nie zgaduj i nie używaj narzędzi.
+
+{POCZATEK}

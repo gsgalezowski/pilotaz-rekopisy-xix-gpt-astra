@@ -1,0 +1,24 @@
+{
+ "id": "pl_dzieduszycka_39417389",
+ "jezyk": "pl",
+ "zbior": "dzieduszycka",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "Moszówka[?] - 13 Marca\n1857 r - Piątek\n\nMoi drodzy - kochani i najdrożsi Państwo,\n\nPani Chorytowska matka ma wielką słu-\nszność mówiąc - że przed siłą tajemniczą każde-\ngo przysłowia z pokorą uchyla głowę - bo nie-\nmal w każdem jest prawda - która wcześniej lub\npóźniej daje się nam we znaki.. Żeśmy trochę\ncichaczem śmiali się z tego - więc cały zastęp przy-\nsłowiów obrażony - wysłał przeciwko nam jednego\nz pomiędzy siebie w missyi dyplomatycznej - aby\nnas praktycznie i namacalnie przekonać o potę-\nżności doświadczeń na własnej skórze Pani Cho-\nrytowskiej. Ambasadorem na ten raz zostało\nstare polskie przysłowie: „Człowiek strzela - Pan Bóg\nkule nosi.” - Wyjeżdżając we środę z Krakowa\nbyliśmy pewni stanąć we dworze o drugiej po\npołudniu we Czwartek - jadąc noc całą; tymczasem\nz ogromnym mozołem dostawszy się tutaj wczoraj\nnad wieczorem - ani wiemy - i nikt wiedzieć nie-\nmoże kiedy potrafimy ruszyć się dalej. - Ale że\nporządek winien być przedewszystkiem - więc",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 13210,
+  "cached_input_tokens": 7168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 3241,
+  "reasoning_output_tokens": 2877
+ },
+ "czas_s": 70.1,
+ "proba": 1,
+ "data": "2026-12-14T18:09:02.371518+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "61ba615cbf237905"
+}

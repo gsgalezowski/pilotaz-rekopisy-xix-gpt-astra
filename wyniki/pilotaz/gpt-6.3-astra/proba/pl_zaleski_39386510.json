@@ -1,0 +1,24 @@
+{
+ "id": "pl_zaleski_39386510",
+ "jezyk": "pl",
+ "zbior": "zaleski",
+ "warunek": "proba",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "a wkrótce i mój Józéf. Rozmawialiśmy o rzeczach religij-\nnych, aby utrzymać w dobrem usposobieniu naszego neofytę[?].\nOkoło 9éj rozeszliśmy się. W domu czytałem Józefowi Przed-\nświt, który mi się niewydaje wcale boskim[?]. Są miejsca\ni wyrażenia pyszne, ale przedmowa zdradza Zygmunta\ni wszędzie nawet w treści poematu sektarz przemaga[?].\nDla tegoć to tak się spodobał Adamowi. Czytałem potem\nsławną Improwizacyą z Dziadów, gdzie tyle piękności\na razem szatańskiéj pychy, że aż trwoga zbiera o\nduszę jego. – Mówiłem Józefowi o mojem powołaniu i\nżyciu bezcelnem[?] jakie tu wiodę w Paryżu, mówiłem\nrozumnie i ogniście. Czas, dawno czas coś z sobą posta-\nnowić. Grzeszny ja bardzo i nieszczęśliwy człowiek\ni łaska boża ani natchnienia już niewracają. Strach.\nModliłem się.\n28 Niedziela Msza[?] i śniadanie u [nieczytelne]. Potem\nwyszedłem na Mszę i Kazanie do Sgo Rocha. O Terlecki\nmówił śmiało, bo się wyuczył dobrze, ale nieszczęśliwa\nretoryka, którą wszędy widać u naszych kaznodziei,\nbrak prostoty i natchnienia razi mię do żywego.\nSiedzę zawsze jak na szpilkach, bo radbym z duszy\niżby słowo Boże przyjęło się w słuchaczach, a widzę\nże rozsiewcy niezgrabni. Trudno to sądzić[?] gorliwych,\npoświęconych braci, dzięki Bogu i za to. Nadchodzi\no! nadchodzi burza, a ja niepożyteczny sługa gnuśnieję\nw jałowych marzeniach, źle ze mną bardzo.\nZmęczony i zbity na duchu, po błocie i słocie\nwróciłem do siebie. Niemogłem nic prawie czytać\nz uwagą, smutno mi i nudno jakbym żywcem zamie-\nrał. Ignacy[?] – Obiad! Na kawie przyszedł Witwicki.\nPowiedziałem[?] o imieninach Sienkiewicza i żałuję\nże nieposzedłem z nim powinszować. Do St Sulpice\nna kazanie Ks. Ravignana niepodobna się było\ndocisnąć. Zawróciliśmy się, Ks. Hieronim niepotrzebnie -",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12154,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5706,
+  "reasoning_output_tokens": 5010
+ },
+ "czas_s": 134.6,
+ "proba": 1,
+ "data": "2026-12-14T12:49:11.922161+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "b9dbca87bced2130"
+}

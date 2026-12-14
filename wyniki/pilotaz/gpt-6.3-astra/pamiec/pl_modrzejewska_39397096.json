@@ -1,0 +1,24 @@
+{
+ "id": "pl_modrzejewska_39397096",
+ "jezyk": "pl",
+ "zbior": "modrzejewska",
+ "warunek": "pamiec",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "NIE ZNAM",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 8738,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 33,
+  "reasoning_output_tokens": 9
+ },
+ "czas_s": 5.1,
+ "proba": 1,
+ "data": "2026-12-14T13:00:24.702260+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "e351d2b08635c59e",
+ "obraz_sha": null
+}

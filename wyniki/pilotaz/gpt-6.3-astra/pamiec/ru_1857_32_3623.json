@@ -1,0 +1,24 @@
+{
+ "id": "ru_1857_32_3623",
+ "jezyk": "ru",
+ "zbior": "raport_1857_32",
+ "warunek": "pamiec",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "NIE ZNAM",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 8765,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 31,
+  "reasoning_output_tokens": 7
+ },
+ "czas_s": 4.9,
+ "proba": 1,
+ "data": "2026-12-14T18:11:25.020077+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "b3675cceca8a6a3f",
+ "obraz_sha": null
+}

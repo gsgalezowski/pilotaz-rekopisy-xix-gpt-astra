@@ -1,0 +1,24 @@
+{
+ "id": "pl_dzieduszycki_39388073",
+ "jezyk": "pl",
+ "zbior": "dzieduszycki",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "D. 5 Grudnia 1816\n\nOdebrałem list od JWWmu Pana Dobrodz\nprzez powracaiącego z tamtąd Della-\npra którego oczekiwaliśmy, dla tego\nniepisałem, anim donosił o Śmierci\nŚp JW Namierowskiego[?] ktory przed kil-\nkuną dniami pisał do mnie aby\nmogł polowac w Lasach Ławieprzyckich\ndodaiąc ponieważ w tych poluią[?] oraz\nwyraż[?] W Podchorodyński Rejowicki[?] i Woy-\ncicki[?] za dawnym Pańskim pozwole-\nniem iak powiedział, na co odpisałem\nMu że iest tam JP. Lustrator Czyłaski[?]\ndo Niego należy i Lasami[?] dla Kompa-\nnii rządzi[?]. Jednak do Niego nieudał\nsię ale do Samoklęsk do W Cewickiego[?]\nz całą Kompaniią udał się tam, we dwa\ndni śmierć przyspieszył Paralis i Apo-\nplexya\nPo pogrzebie Sędzia Pokoiu do Ławieprzyc\nprzysłał Rekwizycyą JWW Pana Dobrodz\nzapraszaiąc abyś zjechał i Opiekę Mało-\nletnych po Śp. JW Namierowskim[?] przyiął\nlecz tą przysłał mi JP. Garbowski[?] radząc się\ndałem Rezolucyą aby odpisali że wyiazd\nz Galicyy[?] trudny długo trzeba niż\nPozwolenie nadeydzie że słabość w tych\nczasach niepozwala daleko wyieżdżać na-\nwet dla interesow swoich i Małoletnych\nniemoże się podiąc Opieki będąc w inszym\nKraiu.",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12587,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 9792,
+  "reasoning_output_tokens": 9322
+ },
+ "czas_s": 215.3,
+ "proba": 1,
+ "data": "2026-12-14T18:08:45.519236+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "c1172304095a9a34"
+}

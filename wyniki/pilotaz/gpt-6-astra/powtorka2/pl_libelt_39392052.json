@@ -1,0 +1,24 @@
+{
+ "id": "pl_libelt_39392052",
+ "jezyk": "pl",
+ "zbior": "libelt",
+ "warunek": "powtorka2",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "Analiza Spektralna\n\nPrzedmiot, który nas w dzisiejszej prelekcyi zajmo-\nwać będzie, stanowi osobną gałąź umiejętności fizycznej,\nna rozłożystem drzewie nauk przyrodniczych nie\ndawno dopiero, bo zaledwie od 10 lat odrosłą, i dla\ntego nie jednemu z Szanownych słuchaczów za-\nledwie z nazwiska znaną. Wyjmuję naturalnie\nmężów uczonych, którym z powołania, wszystkie\nnowe wielkie odkrycia na polu umiejętności nie\nmogą być obce. A jednak jest to nauka tak wiel-\nkiej wagi, i tak nieobliczonych na przyszłość rezul-\ntatów, że warto, aby i publiczność innym[?] zawodom\noddana, a ścisłym umiejętnym badaniom niepoświę-\ncająca się, nabrała o niej wyobrażenia i podziwiła\nku własnemu oświeceniu i podniesieniu ducha,\njaka jest potęga i doniosłość badawczego rozumu\nludzkiego.\nAnaliza spektralna, której nazwisko później dopie-\nro stanie nam się jasnem, będąca połączeniem optyki-\nczyli nauki o świetle, z astronomią fizyczną, czyli\nnauki o fizycznej naturze słońca, planet, gwiazd\ni mgławic niebieskich, sięga wzrokiem geniuszu\nw tak odległe regiony, do jakich się nawet myśl\nludzka zapuszczać nie śmiała. O czem przed 10\nlaty nikt marzyć nawet nie odważył się, stało\nsię\n\n[nieczytelne] w [nieczytelne] [nieczytelne]\n[nieczytelne] (całą [nieczytelne]\nświata[?], jak [nieczytelne]\n[nieczytelne] wypadki[?]. [nieczytelne]\n[nieczytelne] daną[?] [nieczytelne]\npodziwi[?], [nieczytelne] i [nieczytelne]\nale czuje się w [nieczytelne],\n[nieczytelne] duchem i [nieczytelne]\nobjętem być nie [nieczytelne],\njakże zdumie-\nwające odkrycie duch[?]\nten[?] w dziedzinie nauki[?]!\n[nieczytelne]. Wzywały[?] do\nkażdego z nas [nieczytelne]\ni nie wątpię[?], że jeśli\n[nieczytelne] [nieczytelne] do [nieczytelne]\n[nieczytelne] poznamy[?] [nieczytelne]\n[nieczytelne] [nieczytelne] [nieczytelne]",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12645,
+  "cached_input_tokens": 7168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5373,
+  "reasoning_output_tokens": 4660
+ },
+ "czas_s": 114.3,
+ "proba": 1,
+ "data": "2026-12-14T18:11:20.091592+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "d80d6a04ad494602"
+}

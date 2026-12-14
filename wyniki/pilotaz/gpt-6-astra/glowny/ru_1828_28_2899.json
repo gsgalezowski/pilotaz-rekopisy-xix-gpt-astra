@@ -1,0 +1,24 @@
+{
+ "id": "ru_1828_28_2899",
+ "jezyk": "ru",
+ "zbior": "raport_1828_28",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "Министерство\nВнутреннихъ Дѣлъ\n\nДепартаментъ\nПолиціи Исполнительной\nОтдѣленіе\nСтолъ\n\n[nieczytelne] Февраля[?] 1829\n№\n\nЕнисейскій Граж-\nданскій Губернаторъ\nпри донесеніи отъ 29\nДекабря истекшаго 1828го\nгода представилъ г.\nМинистру В. Д. копію\nсъ Всеподданнѣйшаго\nрапорта ко[?] Государю\nИмператору о\nпроизведенномъ имъ\nобозрѣніи Енисейскаго\nи Красноярскаго окру-\nговъ и губернскихъ\nприсутственныхъ\nмѣстъ\n\nВъ Отношеніи къ\nЕнисейскому Граждан-\nскому Губернатору\n[nieczytelne] [nieczytelne]\n\n№ 1[?] Столъ[?] 1[?]\nОтд.[?] [nieczytelne]",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 21462,
+  "cached_input_tokens": 7168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 3820,
+  "reasoning_output_tokens": 3534
+ },
+ "czas_s": 94.3,
+ "proba": 1,
+ "data": "2026-12-14T12:57:41.149602+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "0f7451f12fbdef8b",
+ "obraz_sha": "d7e130d0ea102111"
+}

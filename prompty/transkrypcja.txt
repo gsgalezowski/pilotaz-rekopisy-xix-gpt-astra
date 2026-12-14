@@ -1,0 +1,12 @@
+Załączony obraz to skan strony rękopisu z XIX wieku. Język dokumentu: {JEZYK}. Wykonaj jego wierną transkrypcję dyplomatyczną.
+
+Zasady:
+1. Przepisz tylko to, co faktycznie widać. Nie uzupełniaj treści z domysłu ani z pamięci.
+2. Zachowaj oryginalną pisownię, także dawną, błędną i niekonsekwentną. Nie modernizuj i nie poprawiaj. {PISOWNIA}
+3. Zachowaj wielkie litery, interpunkcję i podział na wiersze. Przeniesienie wyrazu na końcu wiersza oznacz łącznikiem.
+4. Nie rozwijaj skrótów i nie tłumacz tekstu.
+5. Pomiń wyrazy skreślone. Dopiski nad wierszem wstaw w miejscu, do którego należą. Noty na marginesie przepisz po tekście głównym.
+6. Pomiń pieczęcie, współczesną foliację ołówkiem i ucięte fragmenty sąsiedniej strony. Jeśli widać dwie całe strony, przepisz najpierw lewą, potem prawą.
+7. Wyraz odczytany niepewnie oznacz [?] bezpośrednio po nim. Wyraz nieczytelny zastąp przez [nieczytelne].
+
+Nie używaj żadnych narzędzi. W polu "transkrypcja" podaj wyłącznie tekst strony, bez komentarza.

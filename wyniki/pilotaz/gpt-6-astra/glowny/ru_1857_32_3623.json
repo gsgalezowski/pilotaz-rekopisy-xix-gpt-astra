@@ -1,0 +1,24 @@
+{
+ "id": "ru_1857_32_3623",
+ "jezyk": "ru",
+ "zbior": "raport_1857_32",
+ "warunek": "glowny",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "и составляютъ[?] [nieczytelne] [nieczytelne]\n[nieczytelne] [nieczytelne] разными[?] лицами[?].\nВѣдомости [nieczytelne]\nприложены подъ № 1 и 2.\nХотя число дѣлъ и бумагъ по\nприсутственнымъ мѣстамъ\nкъ 1. Января 1858 г., сравнительно\nсъ остаткомъ предшествовав-\nшаго года, нѣсколько увели-\nчилось первыхъ до 146, а послѣд-\nнихъ до 66; но самое поступ-\nленіе оныхъ въ 1857 г. превосходило\nвступленіе[?] предшествовавша-\nго года именно: дѣлъ 2045 и\nбумагъ 13069.\nДѣлопроизводство по Губернскому\nПравленію въ 1857 г. было [nieczytelne]\n\nIII, Мѣстная\nадминистра-\nція и судопроиз-\nводство.\nа.) Общее дви-\nженіе дѣло-\nпроизводства.\nб, Губернское\nПравленіе.",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 21464,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 6896,
+  "reasoning_output_tokens": 6572
+ },
+ "czas_s": 156.0,
+ "proba": 1,
+ "data": "2026-12-14T12:58:42.895285+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "0f7451f12fbdef8b",
+ "obraz_sha": "3494a0e1dfdbe1fe"
+}

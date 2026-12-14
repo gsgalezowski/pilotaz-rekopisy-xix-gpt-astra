@@ -1,0 +1,24 @@
+{
+ "id": "pl_modrzejewska_39397096",
+ "jezyk": "pl",
+ "zbior": "modrzejewska",
+ "warunek": "powtorka2",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "W tej chwili odebrałam list od Ludki[?].\nSkarży się także że listu dawno ode\nmnie nie miała. A ja tak nie-\nzmiernie byłam zajęta - prócz\ntego cierpię na mocne bole głowy,\nzapewnie z powodu dymu i mgły.\nAch! żeby już jak najprędzej\nwiosna przyszła!\nPierwszego Maja mój pierwszy\nwystęp - Czy też Pan przyjedziesz?\nAle wątpię - to będzie za wcześnie.\nW każdym razie cieszymy się\nbardzo, nadzieją spędzenia kilku\npięknych chwil razem. -\nTymczasem uczę się - uczę\ni uczę - aż mi w gardle schnie\naż się usta strzępią. Jakie\nto nudne, to Pan nie masz\npojęcia. Wciąż powtarzać\n\nCzytałeś dużo Tennysona. W jego wczesnych sonetach znalazłam jeden (p.t. Poland)\na w nim wiersz: „Sam[?] o Przedwieczny i Sprawiedliwy Jehowo[?] [nieczytelne] ów[?] [nieczytelne] obłok[?]\nw tęczę[?] gdy ją na troje[?] rozdarto[?]” Lubię go za to!...",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 10995,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 4841,
+  "reasoning_output_tokens": 4496
+ },
+ "czas_s": 124.2,
+ "proba": 1,
+ "data": "2026-12-14T12:59:45.403961+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "998aac04131e1053"
+}

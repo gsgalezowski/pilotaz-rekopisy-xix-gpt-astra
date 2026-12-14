@@ -1,0 +1,24 @@
+{
+ "id": "pl_kulikowska_39393092",
+ "jezyk": "pl",
+ "zbior": "kulikowska",
+ "warunek": "glowny",
+ "model": "gpt-6.3-astra",
+ "wysilek": "high",
+ "transkrypcja": "3) 36° w cieniu - ani jednego odświeżającego tchnienia,\ncisza w powietrzu taka - przeraźliwa - że zda się\nprzysięgło niebo i ziemia patrzeć tylko z drzemią-\ncemi oczyma na gorące słońce, rozpalone mury,\npuste ulice i ziewających chłopców z cu-\nkierni, którzy stojąc na werendzie[?] obok jedyne-\ngo krzaku bluszczu - czekają rychło li kto z go-\nści zjawi się by zażądać porcyi lodów.\nJeden z malców - trzymając, a\nw ręku serwetę w ten sposób ciągle manewruje by trafić\njej końcem w sam środek własnych x pleców; ruch ten nie\nzawsze mu się udaje, serweta, jakgdyby nierada,\nże ją wydobyto z pod pachy, gdzie słodkiego dla[?] niej[?]\nspoczynku używała - usuwa się raz na prawe,\ndrugi raz na lewe ramię, a jej właściciel ruch\nswój na nowo zaczyna. Kolega jego z fi-\nlozoficznym spokojem na tę dziecięcą zabawę\nspogląda - sam zaś zapewne myśli, że słońce\nx z całym[?] wysiłkiem[?] przerzuca ją tedy[?] przez ramię naginając\nprzy tem głowę w ten sposób, że do góry zadarty nos staje na\njednym poziomie z plecami!",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12508,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 4600,
+  "reasoning_output_tokens": 4203
+ },
+ "czas_s": 112.7,
+ "proba": 1,
+ "data": "2026-12-14T13:05:58.588651+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "abd104e9ff06ea0f"
+}

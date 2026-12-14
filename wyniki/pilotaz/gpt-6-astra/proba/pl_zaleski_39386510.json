@@ -1,0 +1,24 @@
+{
+ "id": "pl_zaleski_39386510",
+ "jezyk": "pl",
+ "zbior": "zaleski",
+ "warunek": "proba",
+ "model": "gpt-6-astra",
+ "wysilek": "high",
+ "transkrypcja": "a wkrótce i mój Józéf. Rozmawialiśmy o rzeczach religij-\nnych, aby utrzymać w dobrem usposobieniu naszego neofytę.\nJutro [nieczytelne] się. W domu czytałem Józefowi Przed-\nświt, który mi się niewydaje wcale osobliwy. Są miejsca\ni wyrażenia pyszne, ale przedmowa zdradza Zygmunta\ni wszędzie nawet w treści poematu sektarz przemaga.\nDla tegoć to tak się spodobał Adamowi. Czytałem potém\nsławną Improwizacyą z Dziadów, gdzie tyle pięknoty[?]\na razem szatańskiej pychy, że aż trwoga zbiera o\nduszę jego. – Mówiłem Józefowi o mojem powołaniu i\nżyciu bezcelnem jakie tu wiodę w Paryżu, mówiłem\nrozumnie i ogniście. Czas, dawno czas coś z sobą posta-\nnowić. Grzeszny ja bardzo i nieszczęśliwy człowiek\ni łaska boża ani natchnienia już niewstrząsają. Strach.\nModliłem się.\n28 Niedziela Msza i śniadanie u Księży. Potem\nwyszedłem na Mszę i kazanie do Sgo Rocha. O Terlecki\nmówił śmiało, bo się wyuczył dobrze, ale nieznośna\nretoryka, którą wszędy widać u naszych Kaznodziei,\nbrak prostoty i natchnienia razi dziś do żywego.\nSiedzę zawsze jak na szpilkach, bo radbym z duszy\niżby Słowo Boże przyjęło się w słuchaczach, a widzę\nże zasiewcy niezgrabni. Trudno to [nieczytelne] gorliwych,\npoświęcających braci, dzięki Bogu i za to. Niedostatki[?],\no! niedostatki[?] duże, a ja niepożyteczny sługa gubię się\nw jałowych narzekaniach, ale ze mną bieda.\nZmęczony i zbity na duchu, po błocie i słocie\nwróciłem do siebie. Nie mogłem nic prawie czytać\nz uwagą, smutno mi i nudno jakbym żywcem zamie-\nrał. Gazety – Obiad: Na kawie przyszedł Witwicki.\nPowiedziałem o imieninach Sienkiewicza i żałuję\nże nieposzedłem z nim powinszować. Do Sgo Sulpice\nna kazanie Ks. Ravignana niepodobna się było\ndocisnąć. Zawróciliśmy się, Ks. Hieronim niepotrzebnie",
+ "blad_techniczny": false,
+ "uzyte_narzedzia": [],
+ "uzycie": {
+  "input_tokens": 12680,
+  "cached_input_tokens": 0,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 7936,
+  "reasoning_output_tokens": 7250
+ },
+ "czas_s": 163.6,
+ "proba": 1,
+ "data": "2026-12-14T12:49:40.902277+00:00",
+ "codex": "codex-cli 0.177.4",
+ "prompt_sha": "04b811942d31eb03",
+ "obraz_sha": "b9dbca87bced2130"
+}
